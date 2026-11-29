@@ -7,6 +7,7 @@ import sys
 
 from pathlib import Path
 
+KEY_TEXTBREAK = "$BR"
 KEY_PRINTER_LINEBREAK = "$PRX"
 KEY_PRINTER_NEWPAGE   = "$PRP"
 TEX_LINEBREAK = "\\linebreak"
@@ -34,6 +35,9 @@ f = open(path, "r")
 line = f.readline()
 line_count = 0
 while line:
+  if not line.strip():
+    line = f.readline()
+    continue
   if '#' == line[0]:
     line = f.readline()
     continue
@@ -56,8 +60,10 @@ while line:
     rest_of_line = line[1:]
     line = f"\\firstLetter{{{first_char}}}{rest_of_line}"
 
+  line = line.replace(KEY_TEXTBREAK, "")
   line = line.replace(KEY_PRINTER_LINEBREAK, TEX_LINEBREAK)
   line = line.replace(KEY_PRINTER_NEWPAGE, TEX_NEWPAGE)
+  line = line.replace("  ", " ")
 
   print(line)
 

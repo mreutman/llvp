@@ -2,40 +2,45 @@
 \include "../template-pre.ly"
 
 melody = \relative c' {
-  \clef "blackmensural-c5"
+  \clef "blackmensural-c4"
   \melodyDefaults
   \override Score.SpacingSpanner.base-shortest-duration = #(ly:make-moment 1/8)
   %\tempo 4 = 70
   % 1
-  %a\breve \hideNotes a4 a a a a a a a a \unHideNotes a a g( b) a2 
-  a4 a a\breve a4 a a g( b) a2 \bar "|"
+  d4 d d d\breve d4 c e d2 \bar "|"
   % 2
-  g4 g g\breve g4 \bar "'" g g\breve g4 f e2 \bar "|"
+  c4 c c c c\breve c4 b a2 \bar "|"
   % 3
-  a4 a a a a\breve a4 \bar"'" a a\breve a4 g b a2 \bar "|"
+  d4 d\breve d4 d e( f) f d2 \bar "|"
   % 4
-  g4 g g g g f e2 \bar "|"
+  c4 c c c c\breve c4 c c( e) e d2 \bar "|"
   % 5
-  a4 a a\breve a4 g( b) a2 \bar "|"
+  d4 d d d d d\breve d4 c e d2 \bar "|"
   % 6
-  g4 g g\breve g4 g f e2 \fine
+  c4 c c c\breve c4 b a2 \bar "|"
+  % 7
+  d4 d\breve d4 d e f d2 \bar "|"
+  %8
+  c4 c c\breve c4 c c c b( g) a2 \fine
 }
 
 text = \lyricmode {
   % 1
-  Sân -- cti "Prînçipes çoelèstium" mi -- li -- ti -- á _ -- rum
+  Prîn -- çi -- pes "militiárum" coe -- lès -- ti -- um,
   % 2
-  sem -- per "nos indìgni deprecámur" vos 
-  ut "in angèlica vestra" gló -- ri -- a
+  dep -- re -- cá -- mur "vos, ipsi" in -- dìg -- ni
   % 3
-  çir -- cum -- dé -- tis "ac custodiátis" nos
-  qui "ante vos" pro -- cì -- di -- mus,
+  ut "vestris deprecatiónibus" çir -- cum -- dé _ -- tis nos
   % 4
-  fer -- vèn -- ter ex -- cla -- màn -- tes:
+  vel -- a -- mèn -- to "alárum immateriális" ves -- trae gló _ -- ri -- ae,
   % 5
-  «Sal -- vos "fàçite nos a perículis" et mà _ -- lis,»
+  cus -- to -- di -- èn -- tes "qui ante vos" pro -- cì -- di -- mus,
   % 6
-  qui -- a "estis supernárum ductóres" po -- tes -- tá -- tum.
+  in -- stàn -- ter "ètiam" cla -- má -- mus:
+  % 7
+  «De "perículis" li -- be -- rá -- te nos,»
+  % 8
+  tàm -- quam "supernárum" duc -- tór -- es vir -- tú _ -- tum.
 }
 
 \header {
