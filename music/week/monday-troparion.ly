@@ -13,7 +13,7 @@ melody = \relative c' {
   % 3
   d4 d\breve d4 d e f d2 \bar "|"
   % 4
-  c4 c c c\breve c4 c c( e\tenuto) e d2 \bar "|"
+  c4 c c c\breve c4 c c( d\tenuto) d d2 \bar "|"
   % 5
   d4 d d d d d\breve d4 c\tenuto e d2 \bar "|"
   % 6
