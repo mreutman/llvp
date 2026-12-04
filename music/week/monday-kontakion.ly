@@ -18,7 +18,7 @@ melody = \relative c' {
 
 text = \lyricmode {
   % 1
-  Prînçipes "Dei, minìstri" "glóriae" di -- ví -- nae,
+  Prìnçipes "Dei, minìstri" "glóriae" di -- ví -- nae,
   % 2
   ductóres "angelórum et custódes" hò -- mi -- num,
   % 3

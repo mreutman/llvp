@@ -7,28 +7,28 @@ melody = \relative c' {
   \override Score.SpacingSpanner.base-shortest-duration = #(ly:make-moment 1/8)
   %\tempo 4 = 70
   % 1
-  d4\tenuto d d d\breve d4 c e d2 \bar "|"
+  a4 b d d\breve d4 c e d2 \bar "|"
   % 2
-  c4 c c c c\breve c4 b\tenuto a2 \bar "|"
+  c4 c c c c\breve c4 b a2 \bar "|"
   % 3
   d4 d\breve d4 d e f d2 \bar "|"
   % 4
-  c4 c c c\breve c4 c c( d\tenuto) d d2 \bar "|"
+  c4 c c c\breve c4 c c( d) d d2 \bar "|"
   % 5
-  d4 d d d d d\breve d4 c\tenuto e d2 \bar "|"
+  d4 d d d d d\breve d4 c e d2 \bar "|"
   % 6
   c4 c c c\breve c4 b a2 \bar "|"
   % 7
-  d4 d\breve d4 d e\tenuto f d2 \bar "|"
+  d4 d\breve d4 d e f d2 \bar "|"
   %8
-  c4 c c\breve c4 c c c b\tenuto( g) a2 \fine
+  c4 c c\breve c4 c c c b( g) a2 \fine
 }
 
 text = \lyricmode {
   % 1
-  Prîn -- çi -- pes "militiárum" coe -- lès -- ti -- um,
+  Prìn -- çi -- pes "militiárum" coe -- lès -- ti -- um,
   % 2
-  dep -- re -- cá -- mur "vos, ipsi" in -- dìg -- ni
+  de -- pre -- cá -- mur "vos, ipsi" in -- dìg -- ni
   % 3
   ut "vestris deprecatiónibus" çir -- cum -- dé -- tis nos
   % 4
