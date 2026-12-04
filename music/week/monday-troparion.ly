@@ -7,7 +7,7 @@ melody = \relative c' {
   \override Score.SpacingSpanner.base-shortest-duration = #(ly:make-moment 1/8)
   %\tempo 4 = 70
   % 1
-  a4 b d d\breve d4 c e d2 \bar "|"
+  d d d d\breve d4 c e d2 \bar "|"
   % 2
   c4 c c c c\breve c4 b a2 \bar "|"
   % 3
