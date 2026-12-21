@@ -22,7 +22,7 @@ OS2Version: 4
 OS2_WeightWidthSlopeOnly: 0
 OS2_UseTypoMetrics: 1
 CreationTime: 1483559966
-ModificationTime: 1795576736
+ModificationTime: 1797886200
 PfmFamily: 81
 TTFWeight: 600
 TTFWidth: 5
@@ -4132,7 +4132,7 @@ NameList: AGL For New Fonts
 DisplaySize: -48
 AntiAlias: 1
 FitToEm: 0
-WinInfo: 380 38 14
+WinInfo: 65550 38 14
 BeginPrivate: 0
 EndPrivate
 AnchorClass2: "Anchor-0" "'mark' Mark Positioning in Latin lookup 4 subtable" "Anchor-1" "'mark' Mark Positioning in Latin lookup 4 subtable" "Anchor-2" "'mark' Mark Positioning in Latin lookup 4 subtable" "Anchor-3" "'mark' Mark Positioning in Latin lookup 4 subtable" "Anchor-4" "'mark' Mark Positioning in Latin lookup 5 subtable" "Anchor-5" "'mark' Mark Positioning in Latin lookup 5 subtable" "Anchor-6" "'mark' Mark Positioning in Latin lookup 5 subtable" "Anchor-7" "'mark' Mark Positioning in Latin lookup 5 subtable" "Anchor-8" "'mark' Mark Positioning in Latin lookup 6 subtable" "Anchor-9" "'mark' Mark Positioning in Latin lookup 6 subtable" "Anchor-10" "'mark' Mark Positioning in Latin lookup 6 subtable" "Anchor-11" "'mark' Mark Positioning in Latin lookup 6 subtable" "Anchor-12" "'mark' Mark Positioning in Latin lookup 7 subtable" "Anchor-13" "'mark' Mark Positioning in Latin lookup 7 subtable" "Anchor-14" "'mark' Mark Positioning in Latin lookup 7 subtable" "Anchor-15" "'mkmk' Mark to Mark in Latin lookup 8 subtable" "Anchor-16" "'mkmk' Mark to Mark in Latin lookup 9 subtable" "Anchor-17" "'mkmk' Mark to Mark in Latin lookup 10 subtable" "Anchor-18" "'mkmk' Mark to Mark in Latin lookup 11 subtable"
@@ -97633,7 +97633,7 @@ SplineSet
  -105.512562814 681 -105.512562814 681 -103 676 c 2,16,-1
  -3 477 l 2,0,1
 EndSplineSet
-Validated: 524289
+Validated: 1
 Substitution2: "Single Substitution lookup 55 subtable" uni0302.case
 Substitution2: "'case' Case-Sensitive Forms in Latin lookup 30 subtable" uni0302.case
 Substitution2: "'aalt' Access All Alternates in Latin lookup 0 subtable" uni0302.case
@@ -99995,7 +99995,7 @@ StartChar: circumflex
 Encoding: 710 710 1142
 Width: 239
 GlyphClass: 1
-Flags: WO
+Flags: W
 LayerCount: 2
 Fore
 SplineSet
@@ -100012,7 +100012,7 @@ SplineSet
  134.487437186 681 134.487437186 681 137 676 c 2,16,-1
  237 477 l 2,0,1
 EndSplineSet
-Validated: 524289
+Validated: 1
 Substitution2: "Single Substitution lookup 55 subtable" circumflex.case
 Substitution2: "'case' Case-Sensitive Forms in Latin lookup 30 subtable" circumflex.case
 Substitution2: "'aalt' Access All Alternates in Latin lookup 0 subtable" circumflex.case
@@ -100399,29 +100399,29 @@ EndTTInstrs
 LayerCount: 2
 Fore
 SplineSet
-7 473 m 2,0,1
- 5 473 5 473 2 475.5 c 128,-1,2
- -1 478 -1 478 0 480 c 0,3,4
- 16 511 16 511 35.5 533 c 128,-1,5
- 55 555 55 555 83 555 c 0,6,7
- 94 555 94 555 111 550.5 c 128,-1,8
- 128 546 128 546 133 545 c 0,9,10
- 184 530 184 530 209 530 c 0,11,12
- 229 530 229 530 240.5 536 c 128,-1,13
- 252 542 252 542 264 557 c 0,14,15
- 264 558 264 558 264.5 558 c 128,-1,16
- 265 558 265 558 265 558 c 2,17,18
- 268 558 268 558 270.5 555 c 128,-1,19
- 273 552 273 552 272 550 c 0,20,21
- 252 506 252 506 235.5 491 c 128,-1,22
- 219 476 219 476 195 476 c 0,23,24
- 173 476 173 476 135 487 c 0,25,26
- 118 492 118 492 98.5 496 c 128,-1,27
- 79 500 79 500 63 500 c 0,28,29
- 42 500 42 500 33 495.5 c 128,-1,30
- 24 491 24 491 17.5 483.5 c 128,-1,31
- 11 476 11 476 8 473 c 2,32,-1
- 7 473 l 2,0,1
+7 483 m 6,0,1
+ 5 483 5 483 2 485.5 c 132,-1,2
+ -1 488 -1 488 0 490 c 4,3,4
+ 16 521 16 521 35.5 543 c 132,-1,5
+ 55 565 55 565 83 565 c 4,6,7
+ 94 565 94 565 111 560.5 c 132,-1,8
+ 128 556 128 556 133 555 c 4,9,10
+ 184 540 184 540 209 540 c 4,11,12
+ 229 540 229 540 240.5 546 c 132,-1,13
+ 252 552 252 552 264 567 c 4,14,15
+ 264 568 264 568 264.5 568 c 132,-1,16
+ 265 568 265 568 265 568 c 6,17,18
+ 268 568 268 568 270.5 565 c 132,-1,19
+ 273 562 273 562 272 560 c 4,20,21
+ 252 516 252 516 235.5 501 c 132,-1,22
+ 219 486 219 486 195 486 c 4,23,24
+ 173 486 173 486 135 497 c 4,25,26
+ 118 502 118 502 98.5 506 c 132,-1,27
+ 79 510 79 510 63 510 c 4,28,29
+ 42 510 42 510 33 505.5 c 132,-1,30
+ 24 501 24 501 17.5 493.5 c 132,-1,31
+ 11 486 11 486 8 483 c 6,32,-1
+ 7 483 l 6,0,1
 EndSplineSet
 Validated: 1
 Substitution2: "Single Substitution lookup 55 subtable" tilde.case
@@ -101188,7 +101188,7 @@ StartChar: tilde.narrow
 Encoding: 66027 -1 1166
 Width: 267
 GlyphClass: 1
-Flags: W
+Flags: WO
 TtInstrs:
 NPUSHB
  35
@@ -101232,26 +101232,26 @@ EndTTInstrs
 LayerCount: 2
 Fore
 SplineSet
-29 473 m 2,0,1
- 27 473 27 473 24 475.5 c 128,-1,2
- 21 478 21 478 22 480 c 0,3,4
- 61 555 61 555 103 555 c 0,5,6
- 114 555 114 555 138 544 c 0,7,8
- 168 530 168 530 186 530 c 0,9,10
- 207 530 207 530 217.5 536.5 c 128,-1,11
- 228 543 228 543 239 557 c 0,12,13
- 239 558 239 558 241 558 c 256,14,15
- 243 558 243 558 245.5 555 c 128,-1,16
- 248 552 248 552 247 550 c 0,17,18
- 226 507 226 507 210 491.5 c 128,-1,19
- 194 476 194 476 173 476 c 0,20,21
- 161 476 161 476 148.5 481 c 128,-1,22
- 136 486 136 486 132 487 c 0,23,24
- 102 500 102 500 83 500 c 0,25,26
- 66 500 66 500 56.5 495 c 128,-1,27
- 47 490 47 490 40 483 c 128,-1,28
- 33 476 33 476 30 473 c 2,29,-1
- 29 473 l 2,0,1
+29 483 m 6,0,1
+ 27 483 27 483 24 485.5 c 132,-1,2
+ 21 488 21 488 22 490 c 4,3,4
+ 61 565 61 565 103 565 c 4,5,6
+ 114 565 114 565 138 554 c 4,7,8
+ 168 540 168 540 186 540 c 4,9,10
+ 207 540 207 540 217.5 546.5 c 132,-1,11
+ 228 553 228 553 239 567 c 4,12,13
+ 239 568 239 568 241 568 c 260,14,15
+ 243 568 243 568 245.5 565 c 132,-1,16
+ 248 562 248 562 247 560 c 4,17,18
+ 226 517 226 517 210 501.5 c 132,-1,19
+ 194 486 194 486 173 486 c 4,20,21
+ 161 486 161 486 148.5 491 c 132,-1,22
+ 136 496 136 496 132 497 c 4,23,24
+ 102 510 102 510 83 510 c 4,25,26
+ 66 510 66 510 56.5 505 c 132,-1,27
+ 47 500 47 500 40 493 c 132,-1,28
+ 33 486 33 486 30 483 c 6,29,-1
+ 29 483 l 6,0,1
 EndSplineSet
 Validated: 1
 EndChar
