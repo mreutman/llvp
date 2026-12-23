@@ -1,4 +1,17 @@
-\skipH
+\setlength{\parindent}{2.5em}
+\newenvironment{hangingparas}[1][2\parindent]{%
+  \par
+  \everypar{\hangindent=#1\hangafter=1\noindent}%
+}{%
+  \par
+}
+
+\newcommand{\beginningGloriaPatri}{
+\begin{hangingparas}
+Glória Patri et Fílio et Spirìtui Sâncto,\\
+et nunc et semper et in saécula saeculórum. Amen.
+\end{hangingparas}
+}
 
 {\formatTextNoteSection\bfseries
 
@@ -6,15 +19,13 @@
 
 }
 
-\setlength{\parindent}{2.5em}
-
 \skipI
 
 \input{tmp/labia-mea-aperies}\skipI
 
 \input{tmp/per-orationes-sanctorum-patrum}\skipI
 
-\input{tmp/gloria-tibi}\skipI
+\beginningGloriaPatri\skipI
 
 \input{tmp/rex-coelestis}\skipI
 
@@ -22,7 +33,7 @@
 
 \input{tmp/sanctus}\skipI
 
-\input{tmp/gloria-patri}\skipI
+\beginningGloriaPatri\skipI
 
 \input{tmp/sanctissima-trinitas}\skipI
 
@@ -30,7 +41,7 @@
 
 \input{tmp/domine-miserere}\skipI
 
-\input{tmp/gloria-patri}
+\beginningGloriaPatri
 
 \newpage
 
@@ -42,15 +53,22 @@
 
 \input{tmp/domine-miserere}\skipI
 
-\input{tmp/gloria-patri}\skipI
+\beginningGloriaPatri\skipI
 
-\input{tmp/venite-adoremus-deum-1}\skipI
+%\input{tmp/venite-adoremus-deum-1}
+%\input{tmp/venite-adoremus-deum-2}
+%\input{tmp/venite-adoremus-deum-3}
 
-\input{tmp/venite-adoremus-deum-2}\skipI
+\begin{hangingparas}
+Veníte, adorémus Deum,\\
+Regem nostrum.\skipI
 
-\input{tmp/venite-adoremus-deum-3}\skipI
+Veníte, adorémus et procidámus ante Crîstum,\\
+Regem nostrum et Deum.\skipI
 
-\setlength{\parindent}{0em}
+Veníte, adorémus et procidámus ante ipsum Crîstum,\\
+Regem nostrum et Deum.\skipI
+\end{hangingparas}
 
 \vfill
 
@@ -62,7 +80,7 @@
 
 \vfill
 
-{\hfill\Huge ✠\hfill}
+{\centering\Huge ✠ \par}
 
 \vfill
 
