@@ -35,7 +35,9 @@ latex:
 	$(call fntxt2tex, symbolum-fidei-2, )
 	$(call fntxt2tex, symbolum-fidei-3, )
 	$(call fntxt2tex, symbolum-fidei-4, -a)
-	$(call fntxt2tex, venite-adoremus-deum, )
+	$(call fntxt2tex, venite-adoremus-deum-1, )
+	$(call fntxt2tex, venite-adoremus-deum-2, )
+	$(call fntxt2tex, venite-adoremus-deum-3, )
 
 	./text/psalmi/generate-tex-psalmi.py > $(DIR_TMP)/psalmi.tex
 	#./text/cantica/generate-tex-cantica.py 1 9 > $(DIR_TMP)/cantica-major.tex
