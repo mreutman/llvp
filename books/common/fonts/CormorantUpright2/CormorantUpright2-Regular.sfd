@@ -22,7 +22,7 @@ OS2Version: 4
 OS2_WeightWidthSlopeOnly: 0
 OS2_UseTypoMetrics: 1
 CreationTime: 1483559966
-ModificationTime: 1797886200
+ModificationTime: 1798058416
 PfmFamily: 81
 TTFWeight: 600
 TTFWidth: 5
@@ -4132,7 +4132,7 @@ NameList: AGL For New Fonts
 DisplaySize: -48
 AntiAlias: 1
 FitToEm: 0
-WinInfo: 65550 38 14
+WinInfo: 0 38 14
 BeginPrivate: 0
 EndPrivate
 AnchorClass2: "Anchor-0" "'mark' Mark Positioning in Latin lookup 4 subtable" "Anchor-1" "'mark' Mark Positioning in Latin lookup 4 subtable" "Anchor-2" "'mark' Mark Positioning in Latin lookup 4 subtable" "Anchor-3" "'mark' Mark Positioning in Latin lookup 4 subtable" "Anchor-4" "'mark' Mark Positioning in Latin lookup 5 subtable" "Anchor-5" "'mark' Mark Positioning in Latin lookup 5 subtable" "Anchor-6" "'mark' Mark Positioning in Latin lookup 5 subtable" "Anchor-7" "'mark' Mark Positioning in Latin lookup 5 subtable" "Anchor-8" "'mark' Mark Positioning in Latin lookup 6 subtable" "Anchor-9" "'mark' Mark Positioning in Latin lookup 6 subtable" "Anchor-10" "'mark' Mark Positioning in Latin lookup 6 subtable" "Anchor-11" "'mark' Mark Positioning in Latin lookup 6 subtable" "Anchor-12" "'mark' Mark Positioning in Latin lookup 7 subtable" "Anchor-13" "'mark' Mark Positioning in Latin lookup 7 subtable" "Anchor-14" "'mark' Mark Positioning in Latin lookup 7 subtable" "Anchor-15" "'mkmk' Mark to Mark in Latin lookup 8 subtable" "Anchor-16" "'mkmk' Mark to Mark in Latin lookup 9 subtable" "Anchor-17" "'mkmk' Mark to Mark in Latin lookup 10 subtable" "Anchor-18" "'mkmk' Mark to Mark in Latin lookup 11 subtable"
@@ -6995,7 +6995,6 @@ LayerCount: 2
 Fore
 Refer: 44 69 N 1 0 0 1 0 0 0
 Refer: 1153 -1 N 1 0 0 1 174 239 2
-Validated: 1
 Position2: "'cpsp' Capital Spacing in Latin lookup 0 subtable" dx=5 dy=0 dh=10 dv=0
 EndChar
 
@@ -8772,7 +8771,6 @@ LayerCount: 2
 Fore
 Refer: 75 73 N 1 0 0 1 0 0 0
 Refer: 1153 -1 N 1 0 0 1 54 239 2
-Validated: 1
 Position2: "'cpsp' Capital Spacing in Latin lookup 0 subtable" dx=5 dy=0 dh=10 dv=0
 EndChar
 
@@ -10835,7 +10833,6 @@ LayerCount: 2
 Fore
 Refer: 116 79 N 1 0 0 1 0 0 0
 Refer: 1153 -1 N 1 0 0 1 252 239 2
-Validated: 1
 Position2: "'cpsp' Capital Spacing in Latin lookup 0 subtable" dx=5 dy=0 dh=10 dv=0
 EndChar
 
@@ -14564,7 +14561,6 @@ LayerCount: 2
 Fore
 Refer: 170 85 N 1 0 0 1 0 0 0
 Refer: 1153 -1 N 1 0 0 1 256 239 2
-Validated: 1
 Position2: "'cpsp' Capital Spacing in Latin lookup 0 subtable" dx=5 dy=0 dh=10 dv=0
 EndChar
 
@@ -20710,7 +20706,6 @@ Fore
 Refer: 337 97 N 1 0 0 1 0 0 0
 Refer: 1153 -1 N 1 0 0 1 142 30 2
 Refer: 1109 771 N 1 0 0 1 402 130 2
-Validated: 1
 Substitution2: "'ss07' Style Set 7 in Latin lookup 52 subtable" uni1EB5.ss07
 Substitution2: "'aalt' Access All Alternates in Latin lookup 0 subtable" uni1EB5.ss07
 EndChar
@@ -38066,7 +38061,6 @@ Fore
 Refer: 611 -1 N 1 0 0 1 0 0 0
 Refer: 1153 -1 N 1 0 0 1 80 30 2
 Refer: 1109 771 N 1 0 0 1 340 130 2
-Validated: 1
 EndChar
 
 StartChar: uni01CE.ss07
@@ -100567,23 +100561,22 @@ EndTTInstrs
 LayerCount: 2
 Fore
 SplineSet
-56 450.5 m 128,-1,1
- 29 475 29 475 20 520 c 0,2,3
- 19 526 19 526 38 531 c 128,-1,4
- 57 536 57 536 75 536 c 0,5,6
- 89 536 89 536 90 533 c 0,7,8
- 97 506 97 506 112 491.5 c 128,-1,9
- 127 477 127 477 145 477 c 0,10,11
- 162 477 162 477 176 490.5 c 128,-1,12
- 190 504 190 504 197 529 c 0,13,14
- 199 532 199 532 203 532 c 256,15,16
- 207 532 207 532 211 530 c 128,-1,17
- 215 528 215 528 214 526 c 0,18,19
- 204 478 204 478 176.5 452 c 128,-1,20
- 149 426 149 426 116 426 c 256,21,0
- 83 426 83 426 56 450.5 c 128,-1,1
+56 470.5 m 132,-1,1
+ 29 495 29 495 20 540 c 4,2,3
+ 19 546 19 546 38 551 c 132,-1,4
+ 57 556 57 556 75 556 c 4,5,6
+ 89 556 89 556 90 553 c 4,7,8
+ 97 526 97 526 112 511.5 c 132,-1,9
+ 127 497 127 497 145 497 c 4,10,11
+ 162 497 162 497 176 510.5 c 132,-1,12
+ 190 524 190 524 197 549 c 4,13,14
+ 199 552 199 552 203 552 c 260,15,16
+ 207 552 207 552 211 550 c 132,-1,17
+ 215 548 215 548 214 546 c 4,18,19
+ 204 498 204 498 176.5 472 c 132,-1,20
+ 149 446 149 446 116 446 c 260,21,0
+ 83 446 83 446 56 470.5 c 132,-1,1
 EndSplineSet
-Validated: 1
 EndChar
 
 StartChar: caron.case
@@ -101188,7 +101181,7 @@ StartChar: tilde.narrow
 Encoding: 66027 -1 1166
 Width: 267
 GlyphClass: 1
-Flags: WO
+Flags: W
 TtInstrs:
 NPUSHB
  35
@@ -101816,7 +101809,6 @@ LayerCount: 2
 Fore
 Refer: 1153 -1 N 1 0 0 1 -292 30 2
 Refer: 1109 771 N 1 0 0 1 -32 130 2
-Validated: 1
 Substitution2: "Single Substitution lookup 55 subtable" uni03060303.case
 Substitution2: "'case' Case-Sensitive Forms in Latin lookup 30 subtable" uni03060303.case
 Ligature2: "'ccmp' Glyph Composition/Decomposition in Latin lookup 4 subtable" uni0306 tildecomb
@@ -102124,18 +102116,18 @@ AnchorPoint: "Anchor-8" 145 0 basechar 0
 LayerCount: 2
 Fore
 SplineSet
-152 235 m 17
- 250 235 l 2
- 252 235 252 235 253.5 232 c 0
- 255 229 255 229 255 218 c 0
- 255 200 255 200 250 200 c 6
- 152 200 l 5
- 72 200 l 5
- 31 200 l 6
- 27 200 27 200 27 218 c 0
- 27 235 27 235 31 235 c 2
- 72 235 l 9
- 152 235 l 17
+152 235 m 17,0,-1
+ 250 235 l 2,1,2
+ 252 235 252 235 253.5 232 c 0,3,4
+ 255 229 255 229 255 218 c 0,5,6
+ 255 200 255 200 250 200 c 6,7,-1
+ 152 200 l 5,8,-1
+ 72 200 l 5,9,-1
+ 31 200 l 6,10,11
+ 27 200 27 200 27 218 c 0,12,13
+ 27 235 27 235 31 235 c 2,14,-1
+ 72 235 l 9,15,-1
+ 152 235 l 17,0,-1
 EndSplineSet
 Refer: 410 305 N 1 0 0 1 0 0 0
 Refer: 1144 729 N 1 0 0 1 50 0 0

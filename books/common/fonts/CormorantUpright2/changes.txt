@@ -16,3 +16,4 @@ Modifications from Cormorant Upright
 - increase thickness of guillemets
 - dot accent and dieresis size reduce uniform center to 90%
 - tilde & tilde.narrow: move up by 10
+- breve.case: move up by 10x2

@@ -51,6 +51,6 @@ i = re.sub(r'ŷ', 'y', i)
 
 i = re.sub(r'Ů', 'U', i)
 i = re.sub(r'ů', 'u', i)
-i = re.sub(r'ũ', 'u', i)
+i = re.sub(r'ŭ', 'u', i)
 
 print(i)

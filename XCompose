@@ -4,7 +4,12 @@ include "/usr/share/X11/locale/en_US.UTF-8/Compose"
 <Multi_key>     <bracketleft>  : "«"
 <Multi_key>     <question>     : "¿"
 
-<Multi_key>     <1>            : "ë"
+<Multi_key>     <1>       : "ë"
+
+<Multi_key>     <dollar>  : "Ŭ"
+<Multi_key>     <4>       : "ŭ"
+<Multi_key>     <percent> : "Ĭ"
+<Multi_key>     <5>       : "ĭ"
 
 <Multi_key>     <apostrophe> : "à"
 <Multi_key>     <quotedbl>   : "À"
@@ -44,10 +49,3 @@ include "/usr/share/X11/locale/en_US.UTF-8/Compose"
 <Multi_key>     <x>         : "î"
 <Multi_key>     <B>         : "Ŷ"
 <Multi_key>     <b>         : "ŷ"
-
-<Multi_key>     <H> : "Ũ"
-<Multi_key>     <h> : "ũ"
-<Multi_key>     <T> : "Ĩ"
-<Multi_key>     <t> : "ĩ"
-
-
