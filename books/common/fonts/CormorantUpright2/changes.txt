@@ -17,3 +17,4 @@ Modifications from Cormorant Upright
 - dot accent and dieresis size reduce uniform center to 90%
 - tilde & tilde.narrow: move up by 10
 - breve.case: move up by 10x2
+- breve & breve.case: increase size 110%
