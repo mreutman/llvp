@@ -26,11 +26,11 @@ melody = \relative c' {
 
 text = \lyricmode {
   % 1
-  Prìn -- çi -- pes "militiárum" coe -- lès -- ti -- um,
+  Prìn -- ci -- pes "militiárum" coe -- lès -- ti -- um,
   % 2
   de -- pre -- cá -- mur "vos, ipsi" in -- dìg -- ni
   % 3
-  ut "vestris deprecatiónibus" çir -- cum -- dé -- tis nos
+  ut "vestris deprecatiónibus" cir -- cum -- dé -- tis nos
   % 4
   a -- lá -- rum "velamènto immateriális" ves -- trae gló _ -- ri -- ae,
   % 5

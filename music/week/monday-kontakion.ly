@@ -18,14 +18,14 @@ melody = \relative c' {
 
 text = \lyricmode {
   % 1
-  Prìnçipes "Dei, minìstri" "glóriae" di -- ví -- nae,
+  Prìncipes "Dei, minìstri" "glóriae" di -- ví -- nae,
   % 2
   ductóres "angelórum et custódes" hò -- mi -- num,
   % 3
   pètite "quae nobis utìlia sunt et magnam"
   mi -- se -- ri -- còr -- di -- am,
   % 4
-  ùtpote "suprémi dùçes" in -- cor -- por -- e -- ó  _ -- rum.
+  ùtpote "suprémi dùces" in -- cor -- por -- e -- ó  _ -- rum.
 }
 
 \header {
