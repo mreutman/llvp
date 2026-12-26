@@ -4,9 +4,6 @@ import sys
 
 i = sys.argv[1]
 
-i = re.sub(r'ç', 'c', i)
-i = re.sub(r'Ç', 'C', i)
-
 i = re.sub(r'Á', 'A', i)
 i = re.sub(r'Ó', 'O', i)
 i = re.sub(r'É', 'E', i)
@@ -49,8 +46,9 @@ i = re.sub(r'û', 'u', i)
 i = re.sub(r'î', 'i', i)
 i = re.sub(r'ŷ', 'y', i)
 
-i = re.sub(r'Ů', 'U', i)
-i = re.sub(r'ů', 'u', i)
-i = re.sub(r'ŭ', 'u', i)
+i = re.sub(r'Ĭ', 'J', i)
+i = re.sub(r'ĭ', 'j', i)
+i = re.sub(r'Ŭ', 'V', i)
+i = re.sub(r'ŭ', 'v', i)
 
 print(i)
