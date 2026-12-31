@@ -46,9 +46,6 @@ i = re.sub(r'û', 'u', i)
 i = re.sub(r'î', 'i', i)
 i = re.sub(r'ŷ', 'y', i)
 
-i = re.sub(r'Ĭ', 'J', i)
-i = re.sub(r'ĭ', 'j', i)
-i = re.sub(r'Ŭ', 'V', i)
-i = re.sub(r'ŭ', 'v', i)
+i = re.sub(r'ũ', 'u', i)
 
 print(i)
